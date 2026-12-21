@@ -5,8 +5,10 @@
 //   - production(https://<you>.aws-deployhost.online/api/...)
 // Never hard-code http://localhost/... in your React code.
 
+const API_BASE = import.meta.env.VITE_API_URL || '';
+
 async function request(path, options = {}) {
-  const res = await fetch(`/api/${path}`, {
+  const res = await fetch(`${API_BASE}/api/${path}`, {
     headers: { 'Content-Type': 'application/json' },
     ...options,
   })
