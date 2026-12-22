@@ -4,7 +4,7 @@
 //   GET    ?id=        -> one monitoring visit
 //   POST   {activity_id, visit_date, alive_count, notes?} -> create
 //   PUT    ?id= {same fields} -> update
-//   DELETE ?id=        -> delete
+//   DELETE ?id=        -> delete 
 require __DIR__ . '/_db.php';
 require __DIR__ . '/_auth.php';
 require __DIR__ . '/photo.php';

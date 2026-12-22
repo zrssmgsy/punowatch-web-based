@@ -4,7 +4,7 @@
 //   require __DIR__ . '/_auth.php';
 // Then call require_login() to block anyone who is not logged in,
 // or require_role('officer') to allow only certain roles.
-
+ 
 function start_session(): void {
     if (session_status() === PHP_SESSION_ACTIVE) return; 
     session_set_cookie_params([

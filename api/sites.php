@@ -7,7 +7,7 @@
 //   DELETE ?id=                  -> delete (also deletes that site's planting activities and monitoring visits)
 
 require __DIR__ . '/_db.php';
-require __DIR__ . '/_auth.php';
+require __DIR__ . '/_auth.php'; 
 require __DIR__ . '/_history.php';
 $user = require_login();
 if ($_SERVER['REQUEST_METHOD'] !== 'GET') require_role('officer');

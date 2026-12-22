@@ -14,7 +14,7 @@ Thumbs.db
 .idea/
 
 # uploaded photos (keep only the folder's .htaccess)
-api/uploads/*
+api/uploads/* 
 !api/uploads/.htaccess
 
 
