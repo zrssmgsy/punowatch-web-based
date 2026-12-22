@@ -17,5 +17,8 @@ Thumbs.db
 api/uploads/*
 !api/uploads/.htaccess
 
-# IMPORTANT: frontend/dist is NOT ignored on purpose.
-# The server publishes your BUILT app, so run "npm run build" and commit frontend/dist.
+
+# build output
+frontend/dist/
+frontend.zip
+# own deploy: InfinityFree manual upload, dist not committed
