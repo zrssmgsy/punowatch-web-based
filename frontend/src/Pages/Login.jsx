@@ -11,6 +11,10 @@ const FEATURES = [
   { icon: CalendarCheck, text: 'Log visits and see survival at a glance' },
 ]
 const TREES = ['Narra', 'Mahogany', 'Molave', 'Bamboo', 'Acacia', 'Mangrove', 'Kamagong', 'Dao', 'Lauan', 'Banaba']
+const DEMO_ACCOUNTS = [
+  { label: 'Officer', name: 'officer1', password: 'officer@123' },
+  { label: 'Volunteer', name: 'volunteer1', password: 'volunteer@123' },
+]
 
 export default function Login() {
   const { user, checking, login } = useAuth()
@@ -25,6 +29,11 @@ export default function Login() {
 
   function change(e) {
     setForm({ ...form, [e.target.name]: e.target.value })
+  }
+
+  function fillDemoAccount(account) {
+    setForm({ name: account.name, password: account.password })
+    setError('')
   }
 
   async function submit(e) {
@@ -105,8 +114,13 @@ export default function Login() {
 
           <div className="demo-accounts">
             <strong>Demo accounts</strong>
-            <span>Officer: officer1 / officer@123</span>
-            <span>Volunteer: volunteer1 / volunteer@123</span>
+            <div className="demo-account-buttons">
+              {DEMO_ACCOUNTS.map((account) => (
+                <button key={account.name} type="button" className="ghost demo-account-button" onClick={() => fillDemoAccount(account)}>
+                  Use {account.label} account
+                </button>
+              ))}
+            </div>
           </div>
         </form>
       </div>
